@@ -1,0 +1,194 @@
+##################################
+# OS Files
+##################################
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+##################################
+# Logs
+##################################
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+##################################
+# Node.js
+##################################
+node_modules/
+npm-cache/
+.yarn/*
+!.yarn/patches
+!.yarn/releases
+!.yarn/plugins
+!.yarn/sdks
+!.yarn/versions
+.pnpm-debug.log*
+.pnp.*
+.yarnrc.yml
+package-lock.json
+pnpm-lock.yaml
+
+##################################
+# Next.js / React / Vite
+##################################
+.next/
+out/
+dist/
+build/
+.vite/
+.vercel
+.turbo
+
+##################################
+# Environment Files
+##################################
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+.env.*
+
+##################################
+# Supabase / Firebase
+##################################
+.supabase/
+.firebase/
+
+##################################
+# Python
+##################################
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env/
+.venv/
+venv/
+ENV/
+env/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+##################################
+# Jupyter
+##################################
+.ipynb_checkpoints
+
+##################################
+# C / C++
+##################################
+*.o
+*.obj
+*.exe
+*.out
+*.app
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.class
+
+##################################
+# Java
+##################################
+*.class
+*.jar
+*.war
+*.ear
+*.log
+target/
+
+##################################
+# IDEs & Editors
+##################################
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+*.iml
+
+##################################
+# Build & Cache
+##################################
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+
+##################################
+# Coverage & Testing
+##################################
+coverage/
+.nyc_output/
+cypress/screenshots/
+cypress/videos/
+
+##################################
+# Temporary Files
+##################################
+tmp/
+temp/
+*.tmp
+*.bak
+*.old
+*.orig
+
+##################################
+# Docker
+##################################
+.docker/
+docker-compose.override.yml
+
+##################################
+# Certificates & Keys
+##################################
+*.pem
+*.crt
+*.key
+*.pfx
+
+##################################
+# Uploads
+##################################
+uploads/
+media/
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+##################################
+# Database
+##################################
+*.sqlite
+*.db
+*.sqlite3
+
+##################################
+# MacOS Specific
+##################################
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+##################################
+# Windows Specific
+##################################
+*.lnk
